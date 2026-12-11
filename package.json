@@ -9,10 +9,17 @@
     "deploy": "npm run build && wrangler deploy --config wrangler.worker.jsonc"
   },
   "dependencies": {
-    "astro": "4.11.0",
-    "@astrojs/sitemap": "3.2.1"
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "7.5.0"
   },
   "devDependencies": {
-    "wrangler": "^4.170.0"
+    "esbuild": "0.28.2",
+    "wrangler": "^4.173.1"
+  },
+  "overrides": {
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": ">=22.23.4"
   }
 }
